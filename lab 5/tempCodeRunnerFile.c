@@ -1,0 +1,1 @@
+printf("Biddhyasaud-MacBook-Pro OS cd /Users/OS/lab 5/Q.1\n");

@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/romanraut/OS/lab 5/output/thread_simple'
+relocations:     []
+...

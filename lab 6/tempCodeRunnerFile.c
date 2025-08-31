@@ -1,0 +1,1 @@
+printf("biddhyasaudOS cd /Users/biddhyasaud/OS/lab 7/LRU\n");
